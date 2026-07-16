@@ -1,6 +1,0 @@
-id,name,category,price,inStock
-101,Wireless Mouse,Electronics,25.99,true
-102,Mechanical Keyboard,Electronics,79.99,true
-103,Running Shoes,Apparel,89.00,false
-104,Hydro Flask,Home & Kitchen,34.50,true
-105,LED Desk Lamp,Home & Kitchen,19.99,true
